@@ -23,6 +23,8 @@
       },
       "runtime": {
         "launcherCandidates": [
+          "server/bin/kotlin-language-server",
+          "server/bin/kotlin-language-server.sh",
           "bin/kotlin-language-server",
           "bin/kotlin-language-server.sh",
           "kotlin-language-server"
