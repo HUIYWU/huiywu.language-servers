@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "generatedBy": "AndroidCodeStudio",
+  "generatedFor": "https://github.com/HUIYWU/huiywu.language-servers",
+
+  "generatedAt": "2025-01-09",
+  "servers": [
+    {
+      "id": "fwcd",
+      "language": "kotlin",
+      "name": "fwcd/kotlin-language-server",
+      "backend": "fwcd",
+      "version": "1.3.13",
+      "artifact": {
+        "type": "zip",
+        "entry": "server.zip",
+        "url": "https://github.com/fwcd/kotlin-language-server/releases/download/1.3.13/server.zip"
+      },
+      "install": {
+        "layout": "bundle-root",
+        "targetRelativeTo": "SERVERS_KOTLIN_DIR",
+        "targetSubdir": "fwcd"
+      },
+      "runtime": {
+        "launcherCandidates": [
+          "bin/kotlin-language-server",
+          "bin/kotlin-language-server.sh",
+          "kotlin-language-server"
+        ],
+        "configHome": "$HOME/.config",
+        "cacheHome": "$HOME/.cache"
+      },
+      "notes": [
+        "This manifest is intentionally backend-specific for Kotlin and currently only publishes fwcd.",
+        "AndroidCodeStudio expects the extracted runtime bundle under ${Environment.SERVERS_KOTLIN_DIR}/fwcd.",
+        "Future entries may add javacs or other Kotlin backends with their own install roots and version keys."
+      ]
+    }
+  ]
+}
