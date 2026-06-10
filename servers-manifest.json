@@ -14,7 +14,7 @@
       "artifact": {
         "type": "zip",
         "entry": "server.zip",
-        "url": "https://github.com/fwcd/kotlin-language-server/releases/download/1.3.13/server.zip"
+        "url": "https://github.com/HUIYWU/huiywu.kotlin-language-server/releases/download/1.3.13/server.zip"
       },
       "install": {
         "layout": "bundle-root",
